@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eazypayouts - Load Screen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sidebar">
+    <div class="logo-section">
+   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6qilmaHL2kW3_seQ5oT4FP9-ON17g35FqFQ&s" alt="EazyPayouts Logo">
+
+  <h2>EazyPayouts</h2>
+</div>
+    <ul class="menu">
+      <li class="active">📥 Loads</li>
+      <li>📄 Statements</li>
+      <li>↔️ Transactions</li>
+    </ul>
+    <div class="logout">Logout</div>
+  </div>
+
+  <div class="main">
+    <div class="header">
+      <div class="dropdowns">
+        <select id="companySelect">
+          <option>Company Name</option>
+        </select>
+        <select id="accountSelect">
+          <option>Account Name</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="balance-card">
+      <div class="balance-icon">💰</div>
+      <div>
+        <p>Available Balance</p>
+        <h3 id="balance">₹ 8888,88,88,888</h3>
+      </div>
+    </div>
+
+    <p class="table-title">Latest Loads are displayed here</p>
+
+    <div class="table-wrap">
+      <table id="loadTable">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Credit</th>
+            <th>A/c Balance</th>
+            <th>UTR/RRN</th>
+            <th>A/c No / UPI</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
